@@ -1,0 +1,20 @@
+{
+  "name": "grddd",
+  "owner": {
+    "name": "GRDDD INC.",
+    "url": "https://www.grddd.io"
+  },
+  "metadata": {
+    "description": "GRDDD's own plugins for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "grddd",
+      "source": "./plugins/grddd",
+      "description": "Read and act on your GRDDD Environment from Claude Code.",
+      "category": "productivity",
+      "tags": ["business-operations", "tasks", "mcp"]
+    }
+  ]
+}

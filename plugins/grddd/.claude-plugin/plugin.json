@@ -1,0 +1,27 @@
+{
+  "name": "grddd",
+  "version": "0.1.0",
+  "description": "Read and act on your GRDDD Environment from Claude Code: systems, tasks, signals and team members.",
+  "author": {
+    "name": "GRDDD INC.",
+    "url": "https://www.grddd.io"
+  },
+  "homepage": "https://www.grddd.io",
+  "repository": "https://github.com/Digital-Development-Design/grddd-claude-plugin",
+  "keywords": ["grddd", "business-operations", "tasks", "mcp"],
+  "userConfig": {
+    "mcp_token": {
+      "type": "string",
+      "title": "GRDDD token",
+      "description": "A GRDDD token with the mcp scope. Mint one in GRDDD under Settings, MCP tokens. The token is bound to a single Environment, and everything this plugin reads or writes stays inside that Environment.",
+      "required": true,
+      "sensitive": true
+    },
+    "server_url": {
+      "type": "string",
+      "title": "GRDDD address",
+      "description": "Leave this alone unless you were given a different address for your GRDDD.",
+      "default": "https://www.grddd.io"
+    }
+  }
+}
